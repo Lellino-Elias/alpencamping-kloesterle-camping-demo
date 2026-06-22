@@ -35,12 +35,12 @@ const alpencampingKloesterle: CampsiteConfig = {
     {
       title: "Familiär geführt",
       text: "Familie Breiss führt den Platz persönlich — gepflegt, ruhig und mit moderner Sanitäranlage.",
-      image: { src: `${IMG}/gallery-9f54519559.webp`, alt: "Empfangsgebäude des Alpencamping Klösterle" },
+      image: { src: `${IMG}/gallery-cebaae8fdd.webp`, alt: "Gepflegter Campingplatz am Alpencamping Klösterle mit Blick auf das Hauptgebäude" },
     },
     {
       title: "Sommer wie Winter",
       text: "Im Winter Skibus zu Arlberg und Sonnenkopf, im Sommer starten die Wanderwege direkt am Platz.",
-      image: { src: `${IMG}/gallery-bcb71ae601.webp`, alt: "Verschneite Bergwelt der Skiregion Arlberg" },
+      image: { src: `${IMG}/gallery-439db89647.webp`, alt: "Sommerblick auf Stellplätze am Alpencamping Klösterle mit Bergkulisse" },
     },
   ],
 
@@ -92,7 +92,7 @@ const alpencampingKloesterle: CampsiteConfig = {
       {
         title: "Ruhige Tallage",
         text: "Am Ortsrand von Klösterle in einer Talmulde gelegen — kein Durchzugsverkehr, nur Bergkulisse.",
-        image: { src: `${IMG}/gallery-439db89647.webp`, alt: "Alpencamping Klösterle eingebettet im Klostertal" },
+        image: { src: `${IMG}/gallery-9f54519559.webp`, alt: "Hauptgebäude des Alpencamping Klösterle am ruhigen Ortsrand von Klösterle" },
       },
       {
         title: "Wintercamping am Arlberg",
